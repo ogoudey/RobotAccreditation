@@ -7,7 +7,7 @@ using System.Text;
 
 1. Scan robot
 
-2. Get credentials
+2. Get credentials (<<< this script)
 
 3. Present credentials
 
